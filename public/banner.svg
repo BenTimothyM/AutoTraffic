@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="AutoTraffic v1.0.0 - HTTP Load Testing and Synthetic Traffic Simulator">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1f2937" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#3fb950"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.08"/>
+      <stop offset="55%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="0" y="0" width="1200" height="320" rx="14" fill="#0d1117"/>
+  <rect x="0" y="0" width="1200" height="320" rx="14" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="14" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#262c36" stroke-width="1.5"/>
+
+  <!-- Top accent rule -->
+  <rect x="64" y="0" width="148" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <!-- Left column: Identity -->
+  <g transform="translate(64, 58)">
+    <!-- Version pill -->
+    <rect x="0" y="0" width="166" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="16" cy="13" r="3.5" fill="#22d3ee"/>
+    <text x="28" y="17.5" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.4">CLI  ·  v1.0.0  ·  MIT</text>
+
+    <!-- Title -->
+    <text x="0" y="102" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.2">AutoTraffic</text>
+
+    <!-- Tagline -->
+    <text x="0" y="138" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400">HTTP Load Testing &amp; Synthetic Traffic Simulator</text>
+
+    <!-- Divider -->
+    <line x1="0" y1="168" x2="480" y2="168" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Attribution -->
+    <text x="0" y="198" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+      <tspan fill="#c9d1d9">Ben Timothy</tspan>
+      <tspan dx="10">·</tspan>
+      <tspan dx="10" fill="#58a6ff">github.com/BenTimothyM</tspan>
+      <tspan dx="10">·</tspan>
+      <tspan dx="10">nneb.is-a.dev</tspan>
+    </text>
+  </g>
+
+  <!-- Right column: Minimalist terminal preview -->
+  <g transform="translate(672, 50)">
+    <rect x="0" y="0" width="464" height="220" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+
+    <!-- Terminal title bar -->
+    <line x1="0" y1="34" x2="464" y2="34" stroke="#262c36" stroke-width="1"/>
+    <circle cx="18" cy="17" r="4.5" fill="#30363d"/>
+    <circle cx="34" cy="17" r="4.5" fill="#30363d"/>
+    <circle cx="50" cy="17" r="4.5" fill="#30363d"/>
+    <text x="444" y="21" text-anchor="end" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">session  ·  3 threads  ·  GET</text>
+
+    <!-- Request log rows -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+      <text x="20" y="66">
+        <tspan fill="#6e7681">[T-01]</tspan>
+        <tspan fill="#c9d1d9"> #001  </tspan>
+        <tspan fill="#3fb950" font-weight="600">200</tspan>
+        <tspan fill="#c9d1d9">   14.2 KB  </tspan>
+        <tspan fill="#8b949e">128.4 ms</tspan>
+        <tspan fill="#e6edf3">  GET /</tspan>
+      </text>
+      <text x="20" y="92">
+        <tspan fill="#6e7681">[T-02]</tspan>
+        <tspan fill="#c9d1d9"> #002  </tspan>
+        <tspan fill="#3fb950" font-weight="600">200</tspan>
+        <tspan fill="#c9d1d9">    8.6 KB  </tspan>
+        <tspan fill="#8b949e"> 94.1 ms</tspan>
+        <tspan fill="#e6edf3">  GET /api/health</tspan>
+      </text>
+      <text x="20" y="118">
+        <tspan fill="#6e7681">[T-03]</tspan>
+        <tspan fill="#c9d1d9"> #003  </tspan>
+        <tspan fill="#39c5cf" font-weight="600">302</tspan>
+        <tspan fill="#c9d1d9">    0.4 KB  </tspan>
+        <tspan fill="#8b949e"> 61.8 ms</tspan>
+        <tspan fill="#e6edf3">  GET /docs</tspan>
+      </text>
+      <text x="20" y="144">
+        <tspan fill="#6e7681">[T-01]</tspan>
+        <tspan fill="#c9d1d9"> #004  </tspan>
+        <tspan fill="#f85149" font-weight="600">503</tspan>
+        <tspan fill="#c9d1d9">    1.1 KB  </tspan>
+        <tspan fill="#8b949e">412.0 ms</tspan>
+        <tspan fill="#e6edf3">  GET /v2 </tspan>
+        <tspan fill="#d29922">[r1]</tspan>
+      </text>
+    </g>
+
+    <!-- Progress bar footer -->
+    <line x1="20" y1="168" x2="444" y2="168" stroke="#262c36" stroke-width="1"/>
+    <text x="20" y="196" fill="#22d3ee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Running</text>
+    <rect x="82" y="187" width="214" height="8" rx="4" fill="#21262d"/>
+    <rect x="82" y="187" width="154" height="8" rx="4" fill="url(#accent)"/>
+    <text x="444" y="196" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">14/20  ·  8.4 req/s</text>
+  </g>
+</svg>
